@@ -4,5 +4,5 @@ Super (S)epic Strudel Samples, or SSSS, is a sample pack for [strudel](https://s
 This set of samples is **_NOT_** approved because I am lazy™.   
 The samples included in this pack are samples from a variety of sources with no particular category, and are all samples I could not find on other repos.    
       
-## sample guide
+## Sample Guide
 [todo]
