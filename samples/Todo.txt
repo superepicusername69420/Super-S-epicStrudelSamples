@@ -2,7 +2,7 @@ ssss-vocals:
 0 - think break yeah x
 1 - think break wooh x
 2 - doko no ittate lain
-3 - "eh"
+3 - "eh" x
 4 - generic "hey" sound
 ================
 ssss-games-ultrakill
