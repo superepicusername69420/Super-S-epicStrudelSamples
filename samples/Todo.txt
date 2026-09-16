@@ -1,6 +1,6 @@
 ssss-vocals:
-0 - think break yeah
-1 - think break wooh
+0 - think break yeah x
+1 - think break wooh x
 2 - doko no ittate lain
 3 - "eh"
 4 - generic "hey" sound
