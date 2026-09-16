@@ -6,28 +6,29 @@ ssss-vocals:
 4 - generic "hey" sound
 ================
 ssss-games-ultrakill
-0 - marksman coin
-1 - sword machine death
-(gabriel act 1 and 2 voice lines)
+0 - marksman coin x
+1 - sword machine death x
+(gabriel act 1 and 2 voice lines) 
 ================
 ssss-games-minecraft
-0 - old "oof:
-1 - stepping sounds
+0 - old "oof: x
+1 - stepping sounds 
 2 - eating sound
 ===============
 ssss-games-roblox
-0 - victory
-1 - unsheath
-2 - ouch
-3 - jump
-4 - oof (died)
-5 - explosion
-6 - button
-7 - superball throw (bass)
-===============
+0 - victory x
+1 - unsheath x
+2 - ouch x
+3 - jump x
+4 - oof (died) x
+5 - explosion x
+6 - button x
+7 - superball throw (bass) x
+=============== 
 ssss-games
-0 - gd death sound
-1 - balatro tarot pack sound
+0 - gd death sound x
+1 - balatro card pack sound 1 x
+2 - balatro card back sound 2 x
 ===============
 ssss-jumpstyle
 0 - kick
