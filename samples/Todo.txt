@@ -27,6 +27,6 @@ ssss-jumpstyle
 3 - laugh  
 ===============
 ssss-misc
-0 - scotland the brave
+0 - scotland the brave (public domain)
 1 - M.I.A. paper planes intro (2-3 secs)
-2 - Tu HongGang vocals
+2 - Tu HongGang vocals (public domain)
