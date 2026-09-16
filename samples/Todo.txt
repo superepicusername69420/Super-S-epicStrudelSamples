@@ -15,10 +15,19 @@ ssss-games-minecraft
 1 - stepping sounds
 2 - eating sound
 ===============
+ssss-games-roblox
+0 - victory
+1 - unsheath
+2 - ouch
+3 - jump
+4 - oof (died)
+5 - explosion
+6 - button
+7 - superball throw (bass)
+===============
 ssss-games
 0 - gd death sound
-1 - roblox oof
-2 - balatro tarot pack sound
+1 - balatro tarot pack sound
 ===============
 ssss-jumpstyle
 0 - kick
