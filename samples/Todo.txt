@@ -20,6 +20,12 @@ ssss-games
 1 - roblox oof
 2 - balatro tarot pack sound
 ===============
+ssss-jumpstyle
+0 - kick
+1 - bird
+2 - russian
+3 - laugh  
+===============
 ssss-misc
 0 - scotland the brave
 1 - M.I.A. paper planes intro (2-3 secs)
