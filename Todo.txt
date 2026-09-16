@@ -12,8 +12,8 @@ ssss-games-ultrakill
 ================
 ssss-games-minecraft
 0 - old "oof: x
-1 - stepping sounds 
-2 - eating sound
+1 - stepping sounds x
+2 - eating sound x
 ===============
 ssss-games-roblox
 0 - victory x
