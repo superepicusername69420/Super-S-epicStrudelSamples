@@ -1,0 +1,20 @@
+vocal:
+0 - think break yeah
+1 - think break wooh
+2 - doko no ittate lain
+3 - "eh"
+4 - generic "hey" sound
+================
+ultrakill
+0 - marksman coin
+1 - sword machine death
+(gabriel act 1 and 2 voice lines)
+================
+minecraft
+0 - old "oof:
+1 - stepping sounds
+2 - eating sound
+===============
+misc
+0 - scotland the brave
+1 - M.I.A. paper planes intro (2-3 secs)
