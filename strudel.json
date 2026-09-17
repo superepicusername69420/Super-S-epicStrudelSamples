@@ -1,2 +1,41 @@
-{"base_":"https://raw.githubusercontent.com/superepicusername69420/SuperS-epicStrudelSamples/main/",
+{"_base":"https://raw.githubusercontent.com/superepicusername69420/SuperS-epicStrudelSamples/main/",
+  "ssss_games":[
+    "/samples/Games-Balatro-Explosion1.ogg",
+    "/samples/Games-Balatro-Explosion2.ogg",
+    "/samples/Games-FNaF-World-Chicas-Magic-Rainbow1.mp3",
+    "/samples/Games-FNaF-World-Chicas-Magic-Rainbow2.mp3",
+    "/samples/Games-Geometry-Dash-Death",
+],
+  "ssss_incredibox":[
+    "/samples/Incredibox-Dystopia-Reach.ogg",
+    "/samples/Incredibox-LittleMiss-Bonus-Satisfy.ogg",
+    "/samples/Incredibox-El-Cool-P1.ogg",
+    "/samples/Incredibox-El-Cool-P2.ogg",
+],
+  "ssss_minecraft":[
+    "/samples/Minecraft-Block1.ogg",
+    "/samples/Minecraft-Block2.ogg",
+    "/samples/Minecraft-Block3.ogg",
+    "/samples/Minecraft-Block4.ogg",
+    "/samples/Minecraft-Block5.ogg",
+    "/samples/Minecraft-Block6.ogg",
+    "/samples/Minecraft-Eat1.ogg",
+    "/samples/Minecraft-Eat2.ogg",
+    "/samples/Minecraft-Eat3.ogg",
+    "/samples/Minecraft-Old-Hurt.wav",
+],
+  "ssss_roblox":[
+    "/samples/Roblox-Button",
+    "/samples/Roblox-Explode",
+    "/samples/Roblox-Jump",
+    "/samples/Roblox-Oof",
+    "/samples/Roblox-Ouch",
+    "/samples/Roblox-Superball",
+    "/samples/Roblox-Unsheath",
+    "/samples/Roblox-Victory",
+],
+  "ssss_ultrakill":[
+    
+],
+  
 }
