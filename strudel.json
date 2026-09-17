@@ -35,7 +35,14 @@
     "/samples/Roblox-Victory",
 ],
   "ssss_ultrakill":[
-    
+    "/samples/Ultrakill-Gabriel-Act2-Intro.wav",
+    "/samples/Ultrakill-Gabriel-Act2-Misc1.mp3",
+    "/samples/Ultrakill-Gabriel-Act2-Taunt1.wav",
+    "/samples/Ultrakill-Gabriel-Act2-Taunt2.wav",
+    "/samples/Ultrakill-Gabriel-Act2-Taunt3.wav",
+    "/samples/Ultrakill-Gabriel-Act2-Taunt4.wav",
+    "/samples/Ultrakill-Gun-Coin",
+    "/samples/Ultrakill-Swordmachine-Hurt",
 ],
   
 }
