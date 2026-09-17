@@ -41,8 +41,28 @@
     "/samples/Ultrakill-Gabriel-Act2-Taunt2.wav",
     "/samples/Ultrakill-Gabriel-Act2-Taunt3.wav",
     "/samples/Ultrakill-Gabriel-Act2-Taunt4.wav",
-    "/samples/Ultrakill-Gun-Coin",
-    "/samples/Ultrakill-Swordmachine-Hurt",
+    "/samples/Ultrakill-Gun-Coin.mp3",
+    "/samples/Ultrakill-Swordmachine-Hurt.mp3",
+],
+  "ssss_vocals":[
+    "/samples/Vocals-Doko-No-Itatte.mp3",
+    "/samples/Vocals-Eh.mp3",
+    "/samples/Vocals-Think-Break-Yeah",
+    "/samples/Vocals-Think-Break-Woo",
+],
+  "ssss_jumpstyle":[
+    "/samples/Jumpstyle-Kick1.wav",
+    "/samples/Jumpstyle-Kick2.wav",
+    "/samples/Jumpstyle-Kick3-wav",
+    "/samples/Jumpstyle-Sfx1.mp3",
+    "/samples/Jumpstyle-Sfx2.wav",
+    "/samples/Jumpstyle-Sfx3.wav",
+    "/samples/Jumpstyle-Sfx4.wav",
+    "/samples/Jumpstyle-Sfx5.wav",
+    "/samples/Jumpstyle-Sfx6.wav",
+],
+  "ssss_misc":[
+    "/samples/Misc-AISlop-Homer-Let-The-Barts-Out.wav",
 ],
   
 }
