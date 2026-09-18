@@ -49,6 +49,11 @@
     "/samples/Vocals-Eh.mp3",
     "/samples/Vocals-Think-Break-Yeah",
     "/samples/Vocals-Think-Break-Woo",
+    "/samples/Red-Sun-In-The-Sky1.mp3",
+    "/samples/Red-Sun-In-The-Sky2.mp3",
+    "/samples/Red-Sun-In-The-Sky3.mp3",
+    "/samples/Red-Sun-In-The-Sky4.mp3",
+    "/samples/Red-Sun-In-The-Sky5.mp3",
 ],
   "ssss_jumpstyle":[
     "/samples/Jumpstyle-Kick1.wav",
@@ -63,6 +68,7 @@
 ],
   "ssss_misc":[
     "/samples/Misc-AISlop-Homer-Let-The-Barts-Out.wav",
+    "/samples/Misc-Scotland-The-Brave.mp3",
 ],
   
 }
