@@ -4,6 +4,7 @@ think break wooh x x
 doko no ittate lain x x
 "eh" x x
 generic "hey" sound
+the red sun in the sky vocals x
 ================
 ultrakill:
 marksman coin x x
@@ -40,7 +41,6 @@ kicks x x
 sfx x x
 ===============
 misc:
-scotland the brave (public domain)
+scotland the brave (public domain) x
 M.I.A. paper planes intro (2-3 secs)
-Tu HongGang vocals (public domain)
 Homer let the Barts out (public domain) x x
