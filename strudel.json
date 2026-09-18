@@ -5,7 +5,7 @@
     "samples/Games-Balatro-Explosion2.ogg",
     "samples/Games-FNaF-World-Chicas-Magic-Rainbow1.mp3",
     "samples/Games-FNaF-World-Chicas-Magic-Rainbow2.mp3",
-    "samples/Games-Geometry-Dash-Death"
+    "samples/Games-Geometry-Dash-Death.mp3"
   ],
   "ssss_incredibox":[
     "samples/Incredibox-Dystopia-Reach.ogg",
@@ -26,14 +26,14 @@
     "samples/Minecraft-Old-Hurt.wav"
   ],
   "ssss_roblox":[
-    "samples/Roblox-Button",
-    "samples/Roblox-Explode",
-    "samples/Roblox-Jump",
-    "samples/Roblox-Oof",
-    "samples/Roblox-Ouch",
-    "samples/Roblox-Superball",
-    "samples/Roblox-Unsheath",
-    "samples/Roblox-Victory"
+    "samples/Roblox-Button.wav",
+    "samples/Roblox-Explode.wav",
+    "samples/Roblox-Jump.wav",
+    "samples/Roblox-Oof.wav",
+    "samples/Roblox-Ouch.wav",
+    "samples/Roblox-Superball.wav",
+    "samples/Roblox-Unsheath.wav",
+    "samples/Roblox-Victory.wac"
   ],
   "ssss_ultrakill":[
     "samples/Ultrakill-Gabriel-Act2-Intro.wav",
