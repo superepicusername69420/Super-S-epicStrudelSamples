@@ -33,7 +33,7 @@
     "samples/Roblox-Ouch.wav",
     "samples/Roblox-Superball.wav",
     "samples/Roblox-Unsheath.wav",
-    "samples/Roblox-Victory.wac"
+    "samples/Roblox-Victory.wav"
   ],
   "ssss_ultrakill":[
     "samples/Ultrakill-Gabriel-Act2-Intro.wav",
@@ -48,8 +48,8 @@
   "ssss_vocals":[
     "samples/Vocals-Doko-No-Itatte.mp3",
     "samples/Vocals-Eh.mp3",
-    "samples/Vocals-Think-Break-Yeah",
-    "samples/Vocals-Think-Break-Woo",
+    "samples/Vocals-Think-Break-Yeah.wav",
+    "samples/Vocals-Think-Break-Woo.wav",
     "samples/Red-Sun-In-The-Sky1.mp3",
     "samples/Red-Sun-In-The-Sky2.mp3",
     "samples/Red-Sun-In-The-Sky3.mp3",
