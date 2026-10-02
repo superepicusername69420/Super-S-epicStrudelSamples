@@ -1,6 +1,6 @@
 {
-    "_base": "https://raw.githubusercontent.com/superepicusername69420/Super-S-epicStrudelSamples/main/samples/",
-    "ssss_roblox": [
+    "_base": "https://raw.githubusercontent.com/superepicusername69420/Super-S-epicStrudelSamples/main/",
+    "roblox": [
         "roblox/Roblox-Button.wav",
         "roblox/Roblox-Explode.wav",
         "roblox/Roblox-Jump.wav",
@@ -10,7 +10,7 @@
         "roblox/Roblox-Unsheath.wav",
         "roblox/Roblox-Victory.wav"
     ],
-    "ssss_ultrakill": [
+    "ultrakill": [
         "ultrakill/Ultrakill-Gabriel-Act2-Intro.wav",
         "ultrakill/Ultrakill-Gabriel-Act2-Misc1.mp3",
         "ultrakill/Ultrakill-Gabriel-Act2-Taunt1.wav",
@@ -20,13 +20,13 @@
         "ultrakill/Ultrakill-Gun-Coin.mp3",
         "ultrakill/Ultrakill-Swordmachine-Hurt.mp3"
     ],
-    "ssss_incredibox": [
+    "incredibox": [
         "incredibox/Incredibox-Dystopia-Reach.mp3",
         "incredibox/Incredibox-LittleMiss-Bonus-Satisfy.mp3",
         "incredibox/Incredibox-Wekiddy-El-Cool-P1.mp3",
         "incredibox/Incredibox-Wekiddy-El-Cool-P2.mp3"
     ],
-    "ssss_minecraft": [
+    "minecraft": [
         "minecraft/Minecraft-Block1.mp3",
         "minecraft/Minecraft-Block2.mp3",
         "minecraft/Minecraft-Block3.mp3",
@@ -38,7 +38,7 @@
         "minecraft/Minecraft-Eat3.mp3",
         "minecraft/Minecraft-Old-Hurt.wav"
     ],
-    "ssss_jumpstyle": [
+    "jumpstyle": [
         "jumpstyle/Jumpstyle-Kick1.wav",
         "jumpstyle/Jumpstyle-Kick2.wav",
         "jumpstyle/Jumpstyle-Kick3.wav",
@@ -49,14 +49,14 @@
         "jumpstyle/Jumpstyle-Sfx2.wav",
         "jumpstyle/Jumpstyle-Sfx3.wav"
     ],
-    "ssss_games": [
+    "games": [
         "games/Games-Balatro-Explosion1.mp3",
         "games/Games-Balatro-Explosion2.mp3",
         "games/Games-FNaF-World-Chicas-Magic-Rainbow1.mp3",
         "games/Games-FNaF-World-Chicas-Magic-Rainbow2.mp3",
         "games/Games-Geometry-Dash-Death.mp3"
     ],
-    "ssss_vocals": [
+    "vocals": [
         "vocals/Vocals-Doko-No-Itatte.mp3",
         "vocals/Vocals-Eh.mp3",
         "vocals/Vocals-Red-Sun-In-The-Sky1.mp3",
@@ -67,8 +67,9 @@
         "vocals/Vocals-Think-Break-Woo.wav",
         "vocals/Vocals-Think-Break-Yeah.wav"
     ],
-    "ssss_misc": [
+    "misc": [
         "misc/Misc-AISlop-Homer-Let-The-Barts-Out.wav",
+        "misc/Misc-Fearful-Harmony.mp3",
         "misc/Misc-Scotland-The-Brave.mp3"
     ]
 }
