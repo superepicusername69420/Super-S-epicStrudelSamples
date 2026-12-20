@@ -25,7 +25,12 @@
         "incredibox/Incredibox-LittleMiss-Bonus-Satisfy.mp3",
         "incredibox/Incredibox-Wekiddy-El-Cool-P1.mp3",
         "incredibox/Incredibox-Wekiddy-El-Cool-P2.mp3",
-        "incredibox/Incredibox-Tragibox-Orin-Ayo-Lilac.wav"
+        "incredibox/Incredibox-Tragibox-Orin-Ayo-Lilac.wav",
+        "incredibox/Incredibox-Jeevan-Kafitez",
+        "incredibox/Incredibox-LittleMiss-World",
+        "incredibox/Incredibox-LittleMiss-Miss",
+        "incredibox/Incredibox-Alpha-Choir"
+        
     ],
     "minecraft": [
         "minecraft/Minecraft-Block1.mp3",
